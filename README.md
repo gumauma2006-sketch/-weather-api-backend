@@ -42,6 +42,11 @@ This backend securely handles weather API requests so that the OpenWeather API k
 The following flow explains how the Weather App communicates with the backend and OpenWeather API.
 
 User → Weather App → Cloudflare Worker → OpenWeather API → Cloudflare Worker → Weather App → Weather Results
+
+# Project Screenshot
+
+"Weather App Screenshot" (screenshots/weather-app.png)
+
 # Security
 
 - The OpenWeather API key is stored in Cloudflare as a Worker secret named "OPENWEATHER_API_KEY".
