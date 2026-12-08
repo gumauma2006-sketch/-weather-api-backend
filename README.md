@@ -37,6 +37,31 @@ This backend securely handles weather API requests so that the OpenWeather API k
 - Wrangler
 - GitHub
 
+# Project Architecture
+
+The following diagram shows how the Weather App communicates with the backend and OpenWeather API.
+
+        User
+         |
+         v
+   Weather App
+  (HTML, CSS, JS)
+         |
+         v
+  Cloudflare Worker
+         |
+         v
+   OpenWeather API
+         |
+         v
+  Cloudflare Worker
+         |
+         v
+   Weather App
+         |
+         v
+   Weather Results
+
 # Security
 
 - The OpenWeather API key is stored in Cloudflare as a Worker secret named "OPENWEATHER_API_KEY".
