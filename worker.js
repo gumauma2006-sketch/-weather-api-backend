@@ -1,3 +1,4 @@
+
 export default {
   async fetch(request, env) {
     const corsHeaders = {
@@ -23,6 +24,26 @@ export default {
       return Response.json(
         { message: "Invalid endpoint" },
         { status: 404, headers: corsHeaders }
+      );
+    }
+
+    // Rate limiting
+    const clientIp = request.headers.get("CF-Connecting-IP") || "unknown";
+
+    const { success } = await env.RATE_LIMITER.limit({
+      key: clientIp
+    });
+
+    if (!success) {
+      return Response.json(
+        { message: "Too many requests. Please try again later." },
+        {
+          status: 429,
+          headers: {
+            ...corsHeaders,
+            "Retry-After": "60"
+          }
+        }
       );
     }
 
