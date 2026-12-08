@@ -41,7 +41,8 @@ This backend securely handles weather API requests so that the OpenWeather API k
 
  The following diagram shows how the Weather  App communicates with the backend and        OpenWeather API.
  
- flowchart TD
+ ```mermaid
+flowchart TD
     A[User] --> B[Weather App]
     B --> C[Cloudflare Worker]
     C --> D[OpenWeather API]
