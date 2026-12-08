@@ -39,16 +39,10 @@ This backend securely handles weather API requests so that the OpenWeather API k
 
 # Project Architecture
 
- The following diagram shows how the Weather  App communicates with the backend and        OpenWeather API.
- ```mermaid
- flowchart TD
-    A[User] --> B[Weather App]
-    B --> C[Cloudflare Worker]
-    C --> D[OpenWeather API]
-    D --> C
-    C --> B
-    B --> E[Weather Results]
- ```# Security
+The following flow explains how the Weather App communicates with the backend and OpenWeather API.
+
+User → Weather App → Cloudflare Worker → OpenWeather API → Cloudflare Worker → Weather App → Weather Results
+# Security
 
 - The OpenWeather API key is stored in Cloudflare as a Worker secret named "OPENWEATHER_API_KEY".
 - The API key is not stored in this GitHub repository or exposed in the frontend code.
