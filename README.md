@@ -48,9 +48,8 @@ flowchart TD
     C --> D[OpenWeather API]
     D --> C
     C --> B
-    B --> E[Weather Results]```
- 
-# Security
+    B --> E[Weather Results]
+```# Security
 
 - The OpenWeather API key is stored in Cloudflare as a Worker secret named "OPENWEATHER_API_KEY".
 - The API key is not stored in this GitHub repository or exposed in the frontend code.
