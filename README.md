@@ -1,1 +1,66 @@
-Cloudflare GitHub deployment test
+Weather API Backend
+
+A serverless backend for my Weather App, built using Cloudflare Workers and the OpenWeather API.
+
+This backend securely handles weather API requests so that the OpenWeather API key is not exposed in the frontend code.
+
+Features
+
+- Fetch current weather by city name.
+- Fetch current weather using latitude and longitude.
+- Fetch a 5-day weather forecast.
+- Uses metric units (Celsius).
+- CORS configured for the GitHub Pages frontend.
+- OpenWeather API key stored as a Cloudflare Worker secret.
+- Rate limiting configured to help control excessive requests.
+- Automatic deployment from GitHub using Cloudflare Workers Builds.
+
+API Endpoints
+
+1. Current Weather by City
+
+/weather?city=Hyderabad
+
+2. Current Weather by Location
+
+/weather?lat=17.3850&lon=78.4867
+
+3. 5-Day Weather Forecast
+
+/forecast?city=Hyderabad
+
+Technologies Used
+
+- JavaScript
+- Cloudflare Workers
+- OpenWeather API
+- Wrangler
+- GitHub
+
+Security
+
+- The OpenWeather API key is stored in Cloudflare as a Worker secret named "OPENWEATHER_API_KEY".
+- The API key is not stored in this GitHub repository or exposed in the frontend code.
+- CORS is configured to allow requests from the frontend website.
+- A rate limiter is configured for request control.
+
+Note: CORS and rate limiting help reduce unwanted usage, but they do not make a publicly accessible API completely private.
+
+Automatic Deployment
+
+This repository is connected to Cloudflare Workers Builds.
+Whenever changes are pushed to the "main" branch, Cloudflare can automatically deploy the updated Worker.
+
+Related Project
+
+Frontend Repository:
+https://github.com/gumauma2006-sketch/weather-app
+
+Live Weather App:
+https://gumauma2006-sketch.github.io/weather-app/
+
+Author
+
+B.Tech Computer Science and Engineering Student
+
+This project was developed as part of my web development learning journey.
