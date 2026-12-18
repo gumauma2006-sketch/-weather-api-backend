@@ -65,13 +65,11 @@ Note: CORS and rate limiting help reduce unwanted usage, but they do not make a 
 - API credentials managed securely using Cloudflare Worker secrets.
   
 
-# Related Project
+# Related Projects
 
-## Frontend Repository:
-https://github.com/gumauma2006-sketch/weather-app
-
-## Live Weather App:
-https://gumauma2006-sketch.github.io/weather-app/
+- **Frontend Repository:** [Weather App](https://github.com/gumauma2006-sketch/weather-app)
+- **Live Application:** [Open Weather App](https://gumauma2006-sketch.github.io/weather-app/)
+  
 
 # Author
 
