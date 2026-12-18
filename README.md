@@ -49,7 +49,20 @@ Returns a 5-day weather forecast for the specified city.
 
 The following flow explains how the Weather App communicates with the backend and OpenWeather API.
 
-User → Weather App → Cloudflare Worker → OpenWeather API → Cloudflare Worker → Weather App → Weather Results
+```text
+User
+  ↓
+Weather App (Frontend)
+  ↓
+Cloudflare Worker (Backend)
+  ↓
+OpenWeather API
+  ↓
+Cloudflare Worker
+  ↓
+Weather App
+  ↓
+Weather Results
 
 # Project Screenshot
 
