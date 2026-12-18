@@ -17,17 +17,25 @@ This backend securely handles weather API requests so that the OpenWeather API k
 
 # API Endpoints
 
+All endpoints use the HTTP GET method.
+
 ## 1. Current Weather by City
 
-/weather?city=Hyderabad
+`GET /weather?city=Hyderabad`
+
+Returns current weather information for the specified city.
 
 ## 2. Current Weather by Location
 
-/weather?lat=17.3850&lon=78.4867
+`GET /weather?lat=17.3850&lon=78.4867`
+
+Returns current weather information using latitude and longitude.
 
 ## 3. 5-Day Weather Forecast
 
-/forecast?city=Hyderabad
+`GET /forecast?city=Hyderabad`
+
+Returns a 5-day weather forecast for the specified city.
 
 # Technologies Used
 
