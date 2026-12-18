@@ -45,7 +45,7 @@ User → Weather App → Cloudflare Worker → OpenWeather API → Cloudflare Wo
 
 # Project Screenshot
 
-![Weather App Screenshot](screenshots/weather-app.png)
+![Weather App Screenshot](screenshots/IMG_20261208_160816.jpg)
 
 
 # Security
