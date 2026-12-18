@@ -63,7 +63,7 @@ Note: CORS and rate limiting help reduce unwanted usage, but they do not make a 
 - GitHub repository connected to Cloudflare Workers Builds.
 - Automatic deployment configured from the `main` branch.
 - API credentials managed securely using Cloudflare Worker secrets.
-- 
+  
 
 # Related Project
 
