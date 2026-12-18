@@ -39,11 +39,11 @@ Returns a 5-day weather forecast for the specified city.
 
 # Technologies Used
 
-- JavaScript
-- Cloudflare Workers
-- OpenWeather API
-- Wrangler
-- GitHub
+- **JavaScript** – Backend logic and API request handling.
+- **Cloudflare Workers** – Serverless backend hosting and execution.
+- **OpenWeather API** – Provides current weather and forecast data.
+- **Wrangler** – Cloudflare Workers development and deployment tool.
+- **GitHub** – Source code management and version control.
 
 # Project Architecture
 
