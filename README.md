@@ -1,8 +1,10 @@
 # Weather API Backend
 
-A serverless backend for my Weather App, built using Cloudflare Workers and the OpenWeather API.
+A serverless backend for my Weather App, built using JavaScript, Cloudflare Workers, and the OpenWeather API.
 
-This backend securely handles weather API requests so that the OpenWeather API key is not exposed in the frontend code.
+This backend securely handles weather API requests, including current weather and 5-day forecasts, without exposing the OpenWeather API key in the frontend code.
+
+It also uses CORS configuration and rate limiting to help manage API access and requests.
 
 # Features
 
