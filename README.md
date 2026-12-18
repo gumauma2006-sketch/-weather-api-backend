@@ -97,6 +97,7 @@ Note: CORS and rate limiting help reduce unwanted usage, but they do not make a 
 
 # Author
 
-B.Tech Computer Science and Engineering Student
+**G.Umadevi**  
+B.Tech – Computer Science and Engineering
 
-This project was developed as part of my web development learning journey.
+This project was developed to gain practical experience in backend development, API integration, serverless architecture, and secure API management.
