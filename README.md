@@ -67,6 +67,7 @@ Weather Results
 # Project Screenshot
 
 ![Weather App Screenshot](screenshots/IMG_20261208_160816.jpg)
+```
 
 
 # Security
