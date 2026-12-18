@@ -59,8 +59,11 @@ Note: CORS and rate limiting help reduce unwanted usage, but they do not make a 
 
 # Automatic Deployment
 
-This repository is connected to Cloudflare Workers Builds.
-Whenever changes are pushed to the "main" branch, Cloudflare can automatically deploy the updated Worker.
+- Backend hosted using Cloudflare Workers.
+- GitHub repository connected to Cloudflare Workers Builds.
+- Automatic deployment configured from the `main` branch.
+- API credentials managed securely using Cloudflare Worker secrets.
+- 
 
 # Related Project
 
