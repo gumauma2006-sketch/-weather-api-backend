@@ -6,14 +6,14 @@ This backend securely handles weather API requests so that the OpenWeather API k
 
 # Features
 
-- Fetch current weather by city name.
-- Fetch current weather using latitude and longitude.
-- Fetch a 5-day weather forecast.
+- Fetches current weather by city name.
+- Fetches current weather using latitude and longitude.
+- Provides a 5-day weather forecast.
 - Uses metric units (Celsius).
-- CORS configured for the GitHub Pages frontend.
-- OpenWeather API key stored as a Cloudflare Worker secret.
-- Rate limiting configured to help control excessive requests.
-- Automatic deployment from GitHub using Cloudflare Workers Builds.
+- Configures CORS to allow requests from the GitHub Pages frontend.
+- Stores the OpenWeather API key securely as a Cloudflare Worker secret.
+- Uses rate limiting to help control excessive requests.
+- Supports automatic deployment from GitHub using Cloudflare Workers Builds.
 
 # API Endpoints
 
